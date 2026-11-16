@@ -10,7 +10,7 @@
 
 hoppa_over_felhantering = FALSE
 
-uppdatera_data = FALSE
+uppdatera_data = TRUE
 spara_figurer = FALSE
 
 if (!requireNamespace("rddiagram", quietly = TRUE)) {
@@ -144,6 +144,7 @@ if(uppdatera_data == TRUE){
   
   forandring_nettoomsattning_varde = round((log(nettoomsattning_varde$highest_value_num/nettoomsattning_varde_forsta_ar$highest_value_num))*100,0)
 
+  # Antal anställda
   source(here::here("skript","diag_fek_bransch_fran_2022_korrekt.R"), encoding="UTF-8")
   gg_antal_anstallda_bransch <- rdverktyg::funktion_upprepa_forsok_om_fel( function() {diag_fek_bransch_lan_scb(cont_klartext = "Antal anställda",
                                                                                                      skriv_diagramfil = spara_figurer,
@@ -152,6 +153,17 @@ if(uppdatera_data == TRUE){
   }, hoppa_over = hoppa_over_felhantering)
   
   antal_anstallda_varde <- get_extremes_by_year(antal_anstallda_df, varde, Branschgrupp, år,accuracy = 1) |> 
+    dplyr::slice_max(år, n = 1)
+  
+  # Antal arbetsställen
+  source(here::here("skript","diag_fek_bransch_fran_2022_korrekt.R"), encoding="UTF-8")
+  gg_arbetsstallen_bransch <- rdverktyg::funktion_upprepa_forsok_om_fel( function() {diag_fek_bransch_lan_scb(cont_klartext = "Antal arbetsställen (lokala verksamheter)",
+                                                                                                                skriv_diagramfil = spara_figurer,
+                                                                                                                output_mapp = output_mapp_figur,
+                                                                                                                returnera_data_rmarkdown = TRUE)
+  }, hoppa_over = hoppa_over_felhantering)
+  
+  antal_arbetsstallen_varde <- get_extremes_by_year(antal_arbetsstallen_lokala_verksamheter_df, varde, Branschgrupp, år,accuracy = 1) |> 
     dplyr::slice_max(år, n = 1)
   
   # Produktivitet (BRP/Sysselsatt) - 2 diagram
@@ -171,8 +183,12 @@ if(uppdatera_data == TRUE){
                                                                                        skriv_diagramfil = spara_figurer)
   }, hoppa_over = hoppa_over_felhantering)
   
-  brp_per_invanare_varde <- get_extremes_by_year(data = brp_lan_df, value_var =  `BRP per invånare, löpande priser, tkr`, region_var = region, year_var = år,accuracy = 1,specific_region = "Dalarna",) |> 
+  tillvaxt_max_ar <- max(brp_lan_df$år)
+  
+  brp_per_invanare_varde <- get_extremes_by_year(data = brp_lan_df, value_var =  `BRP per invånare, löpande priser, tkr`, region_var = region, year_var = år,accuracy = 1,specific_region = c("Dalarna"),) |> 
     dplyr::slice_max(år, n = 1) 
+  
+  brp_per_invanare_norrbotten <- plyr::round_any(brp_lan_df |> dplyr::filter(region == "Norrbotten", år == max(år)) |> dplyr::pull(`BRP per invånare, löpande priser, tkr`),10)
  
   # Utländskt ägande - antal anställda
   source(here::here("skript","diag_utlanskt_agande_anstallda_arbetsstallen.R"), encoding="UTF-8")

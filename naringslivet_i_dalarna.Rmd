@@ -120,6 +120,10 @@ Var tydlig med när den offentliga sektorn är inkluderad eller inte. När behö
 
 Arbetsställen behöver också hanteras i någon form eftersom stora företag som är en del av Dalarnas näringsliv har sina säten i andra län. Då behöver arbetsställen som finns i länet och bidrar komma med i analysen.
 
+```{r, echo = FALSE, message = FALSE, warning = FALSE, fig.height=5, fig.width=8, fig.align='center'}
+gg_arbetsstallen_bransch[[1]]
+```
+
 Ge en kort sammanfattning inledningsvis i respektive avsnitt?
 
 Vilka är betydande för Dalarnas ekonomi - nu och historiskt?
@@ -263,7 +267,7 @@ LA- och FA-regioner?
 ## Näringslivets omfattning, utveckling och geografiska fördelning
 Ett antal diagram som ger en bild av näringslivets sammansättning i Dalarna.
 
-Dalarnas största privata arbetsgivare är `r storsta_arbetsgivare_privat_varde$highest_grupp` i Ludvika som år `r storsta_arbetsgivare_privat_varde$år` hade knappt `r format(abs(plyr::round_any(storsta_arbetsgivare_privat_varde$highest_value_num, 100)), big.mark = " ")` anställda. Länets största offentliga arbetsgivare är `r storsta_arbetsgivare_offentlig_varde$highest_grupp` med ungefär `r format(abs(plyr::round_any(storsta_arbetsgivare_offentlig_varde$highest_value_num, 100)), big.mark = " ")` anställda. I samtliga av Dalarnas kommuner, förutom Ludvika, återfinns den största arbetsgivaren inom offentlig verksamhet och det är i majoriteten av fallen just den kommunala verksamheten som är störst. Falu kommun är undantaget där den största arbetsgivaren är Region Dalarna, vilket är en följd av att Falu lasarett, länets största sjukhus, är placerat i kommunen.
+Dalarnas största privata arbetsgivare är `r storsta_arbetsgivare_privat_varde$highest_grupp` i Ludvika, som `r storsta_arbetsgivare_privat_varde$år` hade knappt `r format(abs(plyr::round_any(storsta_arbetsgivare_privat_varde$highest_value_num, 100)), big.mark = " ")` anställda. Länets största offentliga arbetsgivare är `r storsta_arbetsgivare_offentlig_varde$highest_grupp` med ungefär `r format(abs(plyr::round_any(storsta_arbetsgivare_offentlig_varde$highest_value_num, 100)), big.mark = " ")` anställda. I alla kommuner utom Ludvika är den största arbetsgivaren offentlig, och i samtliga fall utom ett är det kommunen själv. Undantaget är Falun, där Region Dalarna är störst eftersom Falu lasarett, länets största sjukhus, ligger i kommunen.
 
 ```{r, echo = FALSE, message = FALSE, warning = FALSE, fig.height=5, fig.width=8, fig.align='center'}
 gg_storsta_arbetsgivare$storsta_arbetsgivare
@@ -370,9 +374,9 @@ Notera dock att förädlingsvärdet i SCB:s databas *Företagens ekonomi* (som a
 Bruttoregionalprodukten (BRP) bygger däremot på regionalräkenskapernas helhetsbild och omfattar hela ekonomin, vilket förklarar att summan av förädlingsvärden i Företagens ekonomi understiger BRP.
 
 ## Tillväxt
-Den ekonomiska tillväxten mäts som förändringen i BNP (eller BRP) mellan två tidsperioder. Det ekonomiska välståndet definieras som nivån på BNP vid en viss tidpunkt och vanligtvis mätt per invånare.
+Ekonomisk tillväxt mäts som den procentuella förändringen i BNP i fasta priser mellan två tidsperioder. På regional nivå används bruttoregionprodukt (BRP), länets motsvarighet till BNP. Välstånd mäts ofta som BNP eller BRP per invånare.
 
-2024 hade Stockholms län den högsta BRP per invånare, cirka 830 tkr. Det är markant högre än Norrbotten med drygt 610 tkr. Dalarna har en BRP per invånare på drygt 450 tkr, vilket är femte lägst i riket. 
+`r tillvaxt_max_ar` hade `r brp_per_invanare_varde$highest_grupp` den högsta BRP per invånare, cirka `r plyr::round_any(brp_per_invanare_varde$highest_value_num,10)` tkr. Det är markant högre än Norrbotten med ungefär `r brp_per_invanare_norrbotten` tkr. Dalarna har en BRP per invånare på ungefär `r plyr::round_any(brp_per_invanare_varde$specific_value_num,10)` tkr, vilket är tydligt lägre än genomsnittet i riket. 
 
 ```{r, echo = FALSE, message = FALSE, warning = FALSE, fig.height=5, fig.width=8, fig.align='center'}
 gg_brp_invanare[[1]]
