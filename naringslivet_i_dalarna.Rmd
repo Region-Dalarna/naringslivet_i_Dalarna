@@ -533,7 +533,7 @@ Exportvärdet år 2024 var drygt 50 miljarder kronor och importvärdet år 2024 
 
 *Kan vi ta fram mer exakta exportsiffror än de som finns i shinyappen?*
 
-Importen till Dalarna är som nämnts ovan cirka 26 miljarder kronoro. 17 företag importerade under 2024 för mer än 100 miljoner kronor. Även i detta fall är Outokumpu Stainless AB och Stora Enso AB de företag med högst omsättning, tillsammans med Stora Enso Skog AB, som importerar för mer än 100 miljoner kronor.
+Importen till Dalarna är som nämnts ovan cirka 26 miljarder kronor. 17 företag importerade under 2024 för mer än 100 miljoner kronor. Även i detta fall är Outokumpu Stainless AB och Stora Enso AB de företag med högst omsättning, tillsammans med Stora Enso Skog AB, som importerar för mer än 100 miljoner kronor.
 
 Det är 13 företag som både exporterar och importerar för mer än 100 miljoner kronor under 2024. Samtliga omsätter minst 1 miljard kronor för verksamhetsåret, utom Autoform i Malung AB och Dellner Couplers AB.
 
@@ -574,8 +574,7 @@ gg_utlandskt_agande_arbetsstallen[[2]]
 ```
 
 # Arbetskraften  
-
-<span class = "kommentar">Hänvisa till en uppdaterad kompetensförsörjningsrapport/Shiny-appar?</span>
+När det gäller arbetskraften i länet finns samlad statistik att hitta i <a href="https://shiny.regiondalarna.se/branscher/" target="_blank">*Branschstatistik Dalarna*</a> och en rapport om kompetensförsörjningen i länet i <a href="https://shiny.regiondalarna.se/kompetensforsorjning/" target="_blank">*Kompetensförsörjning i Dalarna*</a>.
 
 Vad är viktigt för näringslivsperspektivet?
 Vilka är det som är sysselsatta? 
@@ -587,9 +586,19 @@ Pendlar de till arbetet?
 Vilken potential finns det för näringslivet att utvecklas utifrån arbetskraftens sammansättning?
 
 # Det lokala företagandet
-Vad kan vi säga om hur företag ägs och sysselsätter sin verksamhet lokalt? Hur beroende är Dalarnas företag av marknader utanför länet och utanför riket?
+Vad kan vi säga om hur företag ägs och sysselsätter sin verksamhet lokalt? Finns det en god egenförsörjningsgrad i kommunen när det gäller företagsägande och sysselsättning? Hur beroende är Dalarnas och dess kommuners företag av marknader utanför länet och utanför riket?
 
 Utlandsägda företag/arbetsställen (hanteras under internationella relationer, men kan även vara en dimension i en lokal genomgång)
+
+Om man börjar med att titta på antalet *individer* som bor i kommunen. Hur många jobbar också i kommunen? Hur många är anställda? Hur många är egenföretagare? Vad tjänar de?
+
+Hur jämför de sig med de som bor i kommunen, men jobbar någon annanstans? 
+
+Hur jämför sig kommunen mot länet som helhet?
+
+I nästa steg tittar vi på *företagen eller arbetsställena* i kommunen. Inom vilka branscher finns de? Vem äger företagen? Är det någon i kommunen, länet, landet eller utlandet? Hur många anställda har de och hur mycket omsätts i ekonomiska termer? Vilken bredd på företagandet finns? Hur många företag krävs för att komma upp i 50 % av lönesumman?
+
+Avslutningsvis, hur ser det ut med *offentlig sektor* i kommunen. Vilken roll har den på kommunal, regional eller statlig nivå?
 
 # Det sociala företagandet
 Finns det något vi kan göra för att beskriva den sociala dimensionen i länets företagande?
