@@ -114,6 +114,8 @@ gg_fdb_oms_anst$antal_foretag_omsattning_SCB_Dalarna
 
 Vilket datum gäller för uttag ur FDB?
 
+Hur ska vi göra med SNI-koder (2025 eller 2007?)
+
 Verksamheter inom offentlig sektor är exkluderade, även om de har betydelse för företag i privat sektor i form av kunder. Således kan förändringar inom offentligt sektor få effekt på utvecklingen för företag i privat sektor.
 
 Var tydlig med när den offentliga sektorn är inkluderad eller inte. När behövs den för att sätta proportioner mot det privata?
@@ -132,7 +134,18 @@ Hur ser branschstrukturen ut - mix av stora och små, lönsamma företag?
 Koppling mot internationella marknader, kunskapsintensitet och förnyelseförmåga?
 
 # Dalarnas näringsliv och företagande
-Det här avsnittet ger några övergripande basfakta om Dalarnas näringsliv och företag. 
+Det här avsnittet ger några övergripande basfakta om Dalarnas näringsliv och företag.
+
+Länken nedan går till SCB, Företagens ekonomi (FEK) och samtliga branschnyckeltal. Vi behöver bygga en shiny-app för näringslivet att ha som grund för den som vill djupdyka i statistiken.
+https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NV__NV0109__NV0109O/BNT04SNI2025/
+
+Här finns offentligt ägda företag. https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__NV__NV0117/
+
+Kommunägda företag: https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__OE__OE0108__OE0108A/KomFtgK/table/tableViewLayout1/
+
+Regionägda företag: https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__OE__OE0108__OE0108A/LtFtgL/table/tableViewLayout1/
+
+
 
 ```{r, include = FALSE}
   
